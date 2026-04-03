@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Employee Details By ID</title>
+        <link rel="icon" href="image/icon.png"/>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+
+    <body>
+        <div class="container">
+            <h1 style="margin-bottom: 30px;">Get Employee By ID</h1>
+            <hr>
+            <form id="getemployeeform">
+                <center>
+                    <table style="margin-left: 40%; margin-top: 7%;" >
+                         <tr>
+                            <td><label>Employee ID : </label>
+                            <td><input type="number" id="getemployeeid" placeholder="Employee ID" ></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                            <button style="width: 100%; margin-top: 20px;" type="submit">Get Employee</button>
+                        </td>
+                    </tr>
+                    </table>
+                </center>
+            </form>
+
+            <div class="getmessage"></div>
+
+            <center>
+                <table id="getTable" style="margin-top: 30px; display: none;">
+                    <tr>
+                        <th>ID</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Hire Date</th>
+                        <th>Status</th>
+                    </tr>
+                    <tbody id="getbody"></tbody>
+                </table>
+            </center>
+
+            <div class="Backlink">
+                <a href="index.html">Back To Home</a>
+            </div>
+              </div>
+
+         <script src="script.js"> </script>
+    </body>
+</html>

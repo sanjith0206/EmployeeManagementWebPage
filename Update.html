@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Update Empolyees Details</title>
+        <link rel="icon" href="image/icon.png"/>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+
+    <body>
+        <div class="container">
+            <h1 style="margin-bottom: 30px;">Update Employee</h1>
+            <hr>
+            <center>
+            <form id="searchemployeeform">
+                <table>
+                    <tr>
+                        <td><label>Enter Employee ID</label></td>
+                        <td><input type="number" id="searchid" placeholder="Enter the employee id"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <button type="submit" style="width: 100%;">Search Employee</button>
+                        </td>    
+                    </tr>
+                </table>
+                <br><br><br>
+            </form>
+                 <form id="updateEmployeeform" style="display: none;">
+                    <table>
+                        <tr>
+                            <td><label>First Name : </label></td>
+                            <td><input type="text" id="updatefirstname" placeholder="New Frist Name"></td>
+                        </tr>
+                        <tr>
+                            <td> <label>Last Name</label></td>
+                            <td><input type="text" id="updatelastname" placeholder="New Last Name"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Email</label></td>
+                            <td><input type="email" id="updateEmail" placeholder="New Email"></td>
+                        </tr>
+                        <tr>
+                            <td> <label>Department</label></td>
+                            <td><input type="text" id="updatedepartment" placeholder="New Department"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Salary</label></td>
+                            <td><input type="number" id="updatesalary" placeholder="New Salary"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Hire Date</label></td>
+                            <td><input type="date" id="updatehiredate" placeholder="New hire Date"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2"><button type="submit" style="width: 100%;">Update Employee</button></td>
+                        </tr>
+                    </table>
+                 </form>
+        </center>
+
+         <div class="updatemessage"></div>
+         <div class="Backlink">
+                <a href="index.html">Back To Home</a>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

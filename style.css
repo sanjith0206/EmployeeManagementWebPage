@@ -1,0 +1,104 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.header h1,h3,p{
+    padding: 20px;
+    text-align: center;
+}
+
+
+.crud{
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+.crud a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    text-decoration: none;
+    background-color: rgb(21, 81, 233);
+    color: white;
+    border-radius: 5px;
+}
+
+.container{
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+.container form{
+    
+    width: 70%;
+    margin: 20px;
+}
+
+.container table{
+    margin-left: 40px;
+    width: 50%;
+    margin: 10px;
+    padding: 20px;
+}
+
+.container input{
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+}
+.container button {
+    padding: 10px 16px;
+    background-color: rgb(21, 81, 233);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: rgb(21, 81, 233);
+}
+
+.Backlink{
+   position: absolute;
+   top: 6%;
+   right: 10%;
+   font-size: 120%;
+}
+
+.Backlink a {
+    text-decoration: none;
+    color:  rgb(21, 81, 233);
+}
+table {
+    width: 100%;
+    margin: 20px ;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+table, th, td {
+    border: 1px solid;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.active{
+    color: green;
+    border-color: black;
+
+}
+
+.inactive{
+    color:red;
+    border-color: black;
+}
+
+
